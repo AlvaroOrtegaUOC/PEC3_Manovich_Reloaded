@@ -71,6 +71,7 @@ En conclusión, esta hibridación cambia completamente la experiencia de usuario
 
 * Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC. 
 * Ayuda de Waze. https://support.google.com/waze/answer/6071177?hl=es
+* Articulo de la Wikipedia sobre Waze. https://es.wikipedia.org/wiki/Waze
 * FAQ de Microsoft Flight Simulator 2024. https://www.flightsimulator.com/microsoft-flight-simulator-2024-faq/
 * Web oficial de MSFS 2024. https://www.flightsimulator.com/microsoft-flight-simulator-2024
 ----
