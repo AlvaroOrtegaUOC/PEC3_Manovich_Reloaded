@@ -37,7 +37,7 @@ Como en los casos anteriores, Waze no se limita a mezclar los datos de las disti
 
 ## Re-descubriendo la hibridación: Microsoft Flight Simulator 2024
 
-<![endif]-->
+![MSFS 2024, captura propia](images/msfs1.jpg)
 
 Microsoft Flight Simulator 2024 es un caso muy interesante de hibridación, ya que Manovich plantea los simuladores de vuelo como uno de los orígenes del espacio virtual navegable en 3D y con las últimas iteraciones de Microsoft Flight Simulator se ha llevado la hibridación a un nuevo nivel.
 
@@ -54,6 +54,8 @@ Sobre esta primera capa se sitúa una capa de gráficos 3D que contendrán toda 
 Toda esta recreación por sí sola no distaría demasiado de una versión avanzada de Google Earth, es al añadir las capas de simulación e información dinámica cuando cobra vida.
 
 La capa de simulación es el centro de la experiencia, en ella se definen todos los controles del avión y las físicas que actuarán sobre este. Por otro lado la información dinámica dotará de vida al mundo, añadiendo temperatura, viento, nubes, nieve, otros aviones, barcos, etc..
+
+![MSFS 2024, captura propia](images/msfs2.jpg)
 
 Además, toda esta información no es meramente decorativa, la temperatura y el viento afectan a la propia aeronave, afectando a los controles, a la simulación física y a la visibilidad. De la misma manera las aeronaves que vemos nos obligaran a actuar en consecuencia e incluso podremos escuchar sus mensajes por radio y tenerlos en cuenta a la hora de emitir nuestras propias comunicaciones.
 
