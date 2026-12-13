@@ -41,7 +41,7 @@ Como en los casos anteriores, Waze no se limita a mezclar los datos de las disti
 
 Microsoft Flight Simulator 2024 es un caso muy interesante de hibridación, ya que Manovich plantea los simuladores de vuelo como uno de los orígenes del espacio virtual navegable en 3D y con las últimas iteraciones de Microsoft Flight Simulator se ha llevado la hibridación a un nuevo nivel.
 
-En él se hibridación las tecnologías de simulación de aviación tradicionales con las que tradicionalmente lo hacen en una aplicación de mapas como Google Earth, pero podemos observar que, aunque la apariencia es similar, el resultado es muy distinto.
+En él se hibridan las tecnologías de simulación de aviación tradicionales con las que tradicionalmente lo hacen en una aplicación de mapas como Google Earth, pero podemos observar que, aunque la apariencia es similar, el resultado es muy distinto.
 
 Cuando un jugador se pone al mando de un avión en el simulador, puede arrancar el avión de forma realista, siguiendo los procedimientos del manual y rodar hasta la pista por una recreación realista del aeropuerto y volar a lo largo del mundo hasta el aeropuerto que desee o simplemente observar las vistas o incluso su propia casa. Además, podrá cruzarse con otras aeronaves, ya sean simuladas u otros jugadores y si así lo desea con las horas y meteorología real.
 
@@ -57,9 +57,9 @@ La capa de simulación es el centro de la experiencia, en ella se definen todos 
 
 ![MSFS 2024, captura propia](images/msfs2.jpg)
 
-Además, toda esta información no es meramente decorativa, la temperatura y el viento afectan a la propia aeronave, afectando a los controles, a la simulación física y a la visibilidad. De la misma manera las aeronaves que vemos nos obligaran a actuar en consecuencia e incluso podremos escuchar sus mensajes por radio y tenerlos en cuenta a la hora de emitir nuestras propias comunicaciones.
+Además, toda esta información no es meramente decorativa, la temperatura y el viento afectan a la propia aeronave, afectando a los controles, a la simulación física y a la visibilidad. De la misma manera las aeronaves que vemos nos obligarán a actuar en consecuencia e incluso podremos escuchar sus mensajes por radio y tenerlos en cuenta a la hora de emitir nuestras propias comunicaciones.
 
-Por todo esto opino que lleva la representación hibrida un paso más allá, no solo nos permite navegar por un espacio virtual navegable en 3D como describía Manovich en los primeros simuladores, sino que nos permite contemplar y explorar el planeta e interaccionar con multitud de elementos, muchos generados en tiempo real, sobre datos dinámicos reales.
+Por todo esto opino que lleva la representación híbrida un paso más allá, no solo nos permite navegar por un espacio virtual navegable en 3D como describía Manovich en los primeros simuladores, sino que nos permite contemplar y explorar el planeta e interaccionar con multitud de elementos, muchos generados en tiempo real, sobre datos dinámicos reales.
 
 En conclusión, esta hibridación cambia completamente la experiencia de usuario respecto a las tecnologías sobre las que se sustenta, no siendo únicamente una representación del mundo o un simulador donde apretar los botones del avión en un espacio yermo y aislado, sino que introduce al usuario en una experiencia mucho más cercana a pilotar un avión en un entorno real.
 
